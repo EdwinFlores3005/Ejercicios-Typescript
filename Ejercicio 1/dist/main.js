@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 class CabeceraPagina {
     constructor() {
         this.titulo = "";
@@ -13,7 +11,7 @@ class CabeceraPagina {
         this.fuente = fuente;
     }
     definirAlineacion(alineacion) {
-        this.alineacion = this.alineacion;
+        this.alineacion = alineacion;
     }
     imprimir() {
         const encabezado = document.createElement("h1");
@@ -26,8 +24,9 @@ class CabeceraPagina {
 }
 window.addEventListener("DOMContentLoaded", () => {
     const header = new CabeceraPagina();
-    header.obtenerPropiedades("Header automatico", "red", "Arial");
-    header.definirAlineacion("left");
+    header.obtenerPropiedades("It finally worked", "green", "Arial");
+    header.definirAlineacion("center");
     header.imprimir();
 });
+export {};
 //# sourceMappingURL=main.js.map

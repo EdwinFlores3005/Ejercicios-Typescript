@@ -12,7 +12,7 @@ class CabeceraPagina {
     }
 
     definirAlineacion(alineacion: "left"|"center"|"right"): void {
-        this.alineacion = this.alineacion
+        this.alineacion = alineacion
     }
 
     imprimir(): void{
@@ -29,8 +29,8 @@ class CabeceraPagina {
 window.addEventListener("DOMContentLoaded", () => {
     const header = new CabeceraPagina()
 
-    header.obtenerPropiedades("Header automatico", "red", "Arial")
-    header.definirAlineacion("left")
+    header.obtenerPropiedades("It finally worked", "green", "Arial")
+    header.definirAlineacion("center")
     header.imprimir()
 }
 )
