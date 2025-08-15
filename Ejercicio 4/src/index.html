@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">    
+    <title>Banco</title>
+</head>
+<body class="">
+
+    <div class="container text-center mt-3">
+        <div class="d-flex row justify-content-center g-2">
+            <h1>Por favor introduce los datos de tu cuenta:</h1>
+
+            <div class="row justify-content-center">
+                <label for="Nombre"  class="col-4">Nombre</label>
+                <div class="col-3">
+                    <input type="text" placeholder="Nombre" id="name-id"  class="form-control">
+                </div>
+                
+            </div>
+            
+            <div class="w-100"></div>
+
+            <div class="w-50 col justify-content-center">
+                <label for="Tipo de cuenta" class="m-2">Tipo de cuenta</label>
+
+                <input type="radio" id="ahorro-id" value="ahorro" name="cuenta">
+                <label for="ahorro-id" class="m-2" >Ahorro</label>
+
+                <input type="radio" id="corriente-id" value="corriente" name="cuenta">
+                <label for="corriente-id" class="m-2">Corriente</label>
+            </div>
+            
+
+            <div class="w-100"></div>
+
+            <div class="row justify-content-center">
+                <label for="numero-cuenta-id" class="mx-2 col-3">Número de cuenta</label>
+                <div class="col-3">
+                    <input type="number" placeholder="00000" id="numero-cuenta-id" class="mx-2 form-control">
+                </div>
+            </div>
+            
+
+            <div class="w-100"></div>
+
+            <div class="row justify-content-center">
+                <label for="cantidad-id" class="mx-2 col-3">Cantidad</label>
+                <div class="col-3">
+                    <input type="number" placeholder="$0.0" id="cantidad-id" class="mx-2 form-control">
+                </div>
+            </div>
+
+            <div class="w-100"></div>
+
+            <div class="col justify-content-center">
+                <button id="info-id" class="btn btn-primary">Ingresar Información</button>
+            </div>
+
+            
+        </div>
+    </div>
+
+    <div class="container" id="info-container">
+
+    </div>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>    
+    <script type="module" src="../dist/main.js"></script>
+</body>
+</html>
